@@ -1,0 +1,4 @@
+==========================================
+   MySpringBoot4LabProject - INSPIRE CAMP
+   ${spring.application.name}
+==========================================
